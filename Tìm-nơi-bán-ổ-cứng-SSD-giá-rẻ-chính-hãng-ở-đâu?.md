@@ -16,6 +16,7 @@ Một lời khuyên chân thành là bạn không nên tiếc tiền để mua t
 
 Các bạn cũng có thể yên tâm, với sự phát triển bùng nổ của công nghệ hiện nay thì chẳng bao lâu nữa các ổ SSD sẽ trở nên phổ biến và sẽ có rất nhiều nơi bán ổ cứng SSD giá rẻ hơn nhiều so với bây giờ hoặc cũng có thể có một loại ổ cứng khác với dung lượng cao như **[ổ cứng SSD 128GB](http://topway.vn/DIEN-TU/SSD/O-cung-SSD-128GB-Kingfast-F9)**, 256GB, 512GB...được ra đời với nhiều tính năng còn ưu việt hơn hiện tại.
 
+
 **Công ty Cổ phần Truyền thông SFM**
 
 Đ/c: 76i Phạm Viết Chánh P.19, Q.Bình Thạnh Tp Hồ Chí Minh.
